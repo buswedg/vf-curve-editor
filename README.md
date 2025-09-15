@@ -1,6 +1,6 @@
 # vf-curve-editor
 
-Pulled the repo from [nvapioc](https://github.com/Demion/nvapioc) and made some changes to the source code to create 'vnapi-cmd', which you can find [here](https://github.com/buswedg/nvapi-cmd). One of the changes made allows voltage/frequency curves to be loaded and applied to the GPU direct from a csv file. Hence, I created a quick curve editor using [LibreOffice Calc](https://www.libreoffice.org/download/download-libreoffice/) which allows one to target undervolt parameters (target max voltage and frequency) and build the desired curve automatically.
+Pulled the repo from [nvapioc](https://github.com/Demion/nvapioc) and made some changes to the source code to create 'nvapi-cmd', which you can find [here](https://github.com/buswedg/nvapi-cmd). One of the changes made allows voltage/frequency curves to be loaded and applied to the GPU direct from a csv file. Hence, I created a quick curve editor using [LibreOffice Calc](https://www.libreoffice.org/download/download-libreoffice/) which allows one to target undervolt parameters (target max voltage and frequency) and build the desired curve automatically.
 
 I just got a 5090FE, so this is all focused around that card right now. But I'll continue to build on this as I come up with other ideas or work with other GPUs.
 
